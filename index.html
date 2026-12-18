@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#140c08" />
+  <meta name="description" content="Un tocadiscos vintage con música de José José y una carta de cumpleaños para abrir." />
+  <title>Feliz cumpleaños · Un tocadiscos para ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <div class="fondo" id="fondo" aria-hidden="true">
+    <span class="brillo brillo-1"></span>
+    <span class="brillo brillo-2"></span>
+    <span class="brillo brillo-3"></span>
+  </div>
+
+  <div class="contenido">
+    <header class="cabecera">
+      <p class="antetitulo">Una canción · una carta · un deseo</p>
+      <h1 class="titulo">Feliz <span class="script">cumpleaños</span></h1>
+      <div class="ornamento" aria-hidden="true"><i></i><span>✦</span><i></i></div>
+      <p class="subtitulo">Pon la aguja, deja que suene José José y abre la carta cuando quieras.</p>
+    </header>
+
+    <main class="escena">
+      <section class="zona-tocadiscos" aria-label="Tocadiscos">
+        <div class="marco-tocadiscos">
+          <div class="tocadiscos" id="tocadiscos">
+            <div class="madera">
+              <span class="tornillo t1"></span>
+              <span class="tornillo t2"></span>
+              <span class="tornillo t3"></span>
+              <span class="tornillo t4"></span>
+
+              <div class="plato">
+                <div class="vinilo" id="vinilo">
+                  <span class="brillo-vinilo"></span>
+                  <div class="etiqueta">
+                    <span class="etiqueta-sup">Lado A</span>
+                    <strong>José José</strong>
+                    <span class="agujero"></span>
+                    <span class="etiqueta-inf">Para Ciclaly</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="humo-notas" aria-hidden="true">
+                <span>♪</span><span>♫</span><span>♪</span>
+              </div>
+
+              <div class="brazo" id="brazo" aria-hidden="true">
+                <span class="pivote"></span>
+                <span class="barra"></span>
+                <span class="cabezal"></span>
+              </div>
+
+              <div class="controles">
+                <button class="btn-play" id="btn-play" type="button" aria-label="Reproducir música" aria-pressed="false">
+                  <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.9l10.66-6.86a1.06 1.06 0 0 0 0-1.8L9.56 4.24A1.06 1.06 0 0 0 8 5.14Z" fill="currentColor"/></svg>
+                  <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1.2" fill="currentColor"/><rect x="14" y="4.5" width="4" height="15" rx="1.2" fill="currentColor"/></svg>
+                </button>
+                <div class="volumen">
+                  <label for="volumen">Volumen</label>
+                  <input type="range" id="volumen" min="0" max="100" value="65" aria-label="Volumen de la música" />
+                </div>
+                <span class="led" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="nota-tocadiscos" id="estado-audio">Pulsa play para escuchar</p>
+        <p class="pista-audio" id="pista-audio" role="status" hidden></p>
+      </section>
+
+      <section class="zona-carta" aria-label="Carta de cumpleaños">
+        <button class="sobre" id="sobre" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Abrir la carta de cumpleaños">
+          <span class="sobre-cuerpo"></span>
+          <span class="sobre-papel" aria-hidden="true">
+            <span class="papel-linea"></span>
+            <span class="papel-titulo">Feliz cumpleaños</span>
+            <span class="papel-linea corta"></span>
+          </span>
+          <span class="sobre-frente"></span>
+          <span class="sobre-tapa"></span>
+          <span class="sello" aria-hidden="true">♡</span>
+        </button>
+        <p class="nota-carta">Toca el sobre para abrir tu carta</p>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <p>Hecho con cariño, música y un poquito de magia</p>
+    </footer>
+  </div>
+
+  <div class="velo" id="velo" aria-hidden="true" inert>
+    <article class="carta" role="dialog" aria-modal="true" aria-labelledby="carta-titulo" aria-describedby="carta-texto">
+      <button class="cerrar" id="cerrar" type="button" aria-label="Cerrar carta">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <span class="cinta" aria-hidden="true"></span>
+      <p class="para" id="carta-para">Para ti</p>
+      <h2 id="carta-titulo">Feliz cumpleaños</h2>
+      <div class="cuerpo-carta" id="carta-texto">
+        <p style="--i:0">Citlaly, espero que hayas pasado un cumpleaños muy bonito y que hayas disfrutado mucho tu día.</p>
+        <p style="--i:1">Te deseo mucha salud, tranquilidad y que este nuevo año venga acompañado de buenas experiencias, nuevas oportunidades y momentos que valga la pena recordar.</p>
+        <p style="--i:2">Que puedas cumplir tus metas, seguir creciendo y, sobre todo, disfrutar cada etapa de tu vida. Espero que nunca te falten motivos para sonreír ni personas con quienes compartir los buenos momentos.</p>
+        <p style="--i:3">¡Muchas felicidades! Que tengas un excelente año.</p>
+        <p style="--i:4"><strong>Posdata:</strong> Sé que tu cumpleaños era el 16, solo que estuve muy atareado con unas cosas. Pero mejor tarde que nunca, ¿no? JAJAJA.</p>
+        <p style="--i:4"><strong>Posdata x2:</strong> Tampoco sabia que música colocar, ya que esto lo hice con tiempo libre que tuve, espero que te guste, es algo sencillo creo, o no lo sé la verdad, que sea para ti, pero espero que te agrade jajaja. -Jisus</p>
+    </div>
+      <p class="firma" style="--i:4">Con todo mi cariño,<br /><span class="firma-script">Jesús</span></p>
+      <span class="sello-cera" aria-hidden="true">♡</span>
+    </article>
+    <div class="confeti" id="confeti" aria-hidden="true"></div>
+  </div>
+
+  <audio id="cancion" preload="auto" loop>
+    <source src="musica/ElTriste.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
